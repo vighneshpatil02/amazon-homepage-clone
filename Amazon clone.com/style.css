@@ -1,0 +1,281 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    border: border-box;
+}
+
+.navbar{
+    height:60px;
+    background-color:#131A22;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav-logo{
+    align-items: center;
+    height: 50px;
+    width: 100px;
+    border: 1px solid transparent;
+}
+
+.border :hover{
+    border: 1px solid white;
+}
+.logo{
+    align-items: center;
+    background-image: url(amzonlogo.png);
+    height:50px;
+    width: 100px;
+    background-size:cover;
+   
+}
+
+
+
+
+.Dilivery{
+    font-size: 14px;
+    margin-left: 13px;
+}
+
+.sec-Dilivery{
+    display: flex;
+    font-size: 18px;
+}
+.India{
+    font-size: 16px;
+
+}
+.nav-address:hover{
+    padding: 5px;
+    border: 1px solid white;
+}
+
+
+
+.nav-search{
+    display: flex;
+    background-color: #febd68;
+    width: 620px;
+    height: 40px;
+     border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+  border-radius: 6px;
+}
+.search-select{
+    width: 45px;
+}
+.search-icon{
+    width: 45px;  
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.search-input{
+    width: 100%;
+}
+.nav-search:hover{
+    border: 2px solid goldenrod;
+}
+
+
+
+.language{
+    display: flex;
+     background-color: #131A22;
+     width: 45px;
+    height: 45px;
+    align-items: center;
+}
+.flag{
+    font-size: 40px;
+    background-color: #131A22;
+    display: flex;
+    padding: 5px;
+}
+.select-language{ 
+    border: #0f1111;
+   background-color: #131A22;
+    color: white;
+    height: 35px;
+    width: 43px;
+}
+.flag:hover{
+        border: 1px solid white;
+}
+
+
+
+.signin{
+    padding: 5px;
+}
+.Hello-Returns{
+    font-size: 15px;
+}
+.Accounts-Order{
+    font-size: 20px;
+    font-weight: bolder;
+}
+.signin:hover{
+    border: 1px solid white;
+}
+
+
+
+.cart{
+    display: flex;
+    padding: 10px;
+}
+.cart-icon{
+    font-size: 25px;
+}
+.cart-written{
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: bolder;
+}
+
+
+
+.setting{
+    font-weight: bolder;
+}
+.all-setting{
+    font-weight: bold;
+    color: white;
+    background-color: #222f3d;
+    border: #222f3d;
+}
+.panel{
+    background-color: #222f3d;
+    height:40px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.panelops p{
+    display: inline;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+
+
+
+
+.hero_section{
+    background-image: url(hero_image.png);
+    height: 347px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: flex-end;
+}
+.hero_msg{
+    font-size: 17.6px;
+    background-color: white;
+    height: 40px;
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.hero_msg a{
+    color: #007185;
+}
+
+
+
+.shop_section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+.box{
+    margin-top: 15px;
+    width: 23%;
+    height: 430px;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+.box_img{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+   height:350px; 
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.box_content{
+    
+  margin: 0px 20px;
+}
+.box_content a{
+    font: 13px;
+    color: #2162A1;
+    text-decoration: none;
+}
+
+
+footer{
+    margin-top: 15px;
+}
+.foot_panel1{
+    height: 50px;
+    color: white;
+    background-color: #37475a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.foot_panel2{
+    height: 400px;
+    background-color: #232F3E;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+}
+.foot_panel2 p{
+     font-size: 16px;
+     font-weight:700;
+     padding-bottom: 10px;
+}
+.foot_panel2 ul a{
+    display: block;
+    font-size: 14px;
+    margin-top: 10px;
+    color: #dddddd;
+}
+.foot_panel3{
+    height: 70px;
+    background-color: #232F3E;
+    border-top: 1px solid #e2e7e6 ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.panel3_img{
+    height: 60px;
+    width: 100px;
+    background-image: url(amzonlogo.png);
+    background-size: cover;
+}
+.panel4{
+    height: 80px;
+    background-color: #131A22;
+    color: #dddddd;
+     text-align: center;
+     padding-top: 30px;
+
+}
+.panel4-end{
+ display: flex;
+ justify-content: center;
+}
